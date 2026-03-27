@@ -1,0 +1,41 @@
+# Node.js
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Environment variables
+.env
+
+# Build artifacts
+dist
+build
+
+# IDE and editor specific files
+.idea
+.vscode
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Smart contracts
+cache/
+out/

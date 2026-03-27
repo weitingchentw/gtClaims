@@ -1,0 +1,509 @@
+{
+  "1": {
+    "26": {
+      "collateralAmt": "904022670666466425410",
+      "debtAmt": "723009261",
+      "principal": 180
+    },
+    "27": {
+      "collateralAmt": "904107984970401343298",
+      "debtAmt": "722959301",
+      "principal": 180
+    },
+    "28": {
+      "collateralAmt": "904765563791290083845",
+      "debtAmt": "723009829",
+      "principal": 180
+    },
+    "29": {
+      "collateralAmt": "904707467680549164007",
+      "debtAmt": "723010239",
+      "principal": 180
+    },
+    "30": {
+      "collateralAmt": "401561129384090096771",
+      "debtAmt": "321337981",
+      "principal": 80
+    },
+    "31": {
+      "collateralAmt": "401987142617352882387",
+      "debtAmt": "321328105",
+      "principal": 80
+    },
+    "32": {
+      "collateralAmt": "402402128990923330069",
+      "debtAmt": "321337996",
+      "principal": 80
+    },
+    "33": {
+      "collateralAmt": "401671650809433151897",
+      "debtAmt": "321328120",
+      "principal": 80
+    },
+    "34": {
+      "collateralAmt": "402081499637358738177",
+      "debtAmt": "321328202",
+      "principal": 80
+    },
+    "35": {
+      "collateralAmt": "401522523864267528123",
+      "debtAmt": "321318325",
+      "principal": 80
+    },
+    "36": {
+      "collateralAmt": "100358844008183838391",
+      "debtAmt": "80329547",
+      "principal": 20
+    },
+    "37": {
+      "collateralAmt": "100443098610616746964",
+      "debtAmt": "80334512",
+      "principal": 20
+    },
+    "38": {
+      "collateralAmt": "100433774013882320308",
+      "debtAmt": "80333895",
+      "principal": 20
+    },
+    "39": {
+      "collateralAmt": "100424447687898741573",
+      "debtAmt": "80333277",
+      "principal": 20
+    },
+    "40": {
+      "collateralAmt": "100416332370251838927",
+      "debtAmt": "80333867",
+      "principal": 20
+    },
+    "41": {
+      "collateralAmt": "100407007094845964843",
+      "debtAmt": "80333250",
+      "principal": 20
+    },
+    "42": {
+      "collateralAmt": "100399043978755157417",
+      "debtAmt": "80333990",
+      "principal": 20
+    },
+    "43": {
+      "collateralAmt": "100389723544293431149",
+      "debtAmt": "80333372",
+      "principal": 20
+    },
+    "44": {
+      "collateralAmt": "100381010480326960826",
+      "debtAmt": "80333360",
+      "principal": 20
+    },
+    "45": {
+      "collateralAmt": "100371692524308148252",
+      "debtAmt": "80332742",
+      "principal": 20
+    },
+    "46": {
+      "collateralAmt": "100363582773989525495",
+      "debtAmt": "80333331",
+      "principal": 20
+    },
+    "47": {
+      "collateralAmt": "100354268197952560975",
+      "debtAmt": "80332714",
+      "principal": 20
+    },
+    "48": {
+      "collateralAmt": "100346719484491416959",
+      "debtAmt": "80333907",
+      "principal": 20
+    },
+    "49": {
+      "collateralAmt": "100336758682023626145",
+      "debtAmt": "80333290",
+      "principal": 20
+    },
+    "50": {
+      "collateralAmt": "100326601097750419420",
+      "debtAmt": "80332673",
+      "principal": 20
+    },
+    "51": {
+      "collateralAmt": "100317649236530136371",
+      "debtAmt": "80333262",
+      "principal": 20
+    },
+    "52": {
+      "collateralAmt": "100307494095495027610",
+      "debtAmt": "80332645",
+      "principal": 20
+    },
+    "53": {
+      "collateralAmt": "100405794637598726372",
+      "debtAmt": "80333385",
+      "principal": 20
+    },
+    "54": {
+      "collateralAmt": "100396474313069542153",
+      "debtAmt": "80332768",
+      "principal": 20
+    },
+    "55": {
+      "collateralAmt": "100387758383062768180",
+      "debtAmt": "80332754",
+      "principal": 20
+    },
+    "56": {
+      "collateralAmt": "100378441544051805094",
+      "debtAmt": "80332136",
+      "principal": 20
+    },
+    "57": {
+      "collateralAmt": "100370929480383518748",
+      "debtAmt": "80333329",
+      "principal": 20
+    },
+    "58": {
+      "collateralAmt": "100362820802609692579",
+      "debtAmt": "80333919",
+      "principal": 20
+    },
+    "59": {
+      "collateralAmt": "100353505301471267388",
+      "debtAmt": "80333301",
+      "principal": 20
+    },
+    "60": {
+      "collateralAmt": "100344101915274462520",
+      "debtAmt": "80332684",
+      "principal": 20
+    },
+    "61": {
+      "collateralAmt": "100334822959562499210",
+      "debtAmt": "80332822",
+      "principal": 20
+    },
+    "62": {
+      "collateralAmt": "100324665682108705315",
+      "debtAmt": "80332203",
+      "principal": 20
+    },
+    "63": {
+      "collateralAmt": "100316314606922442461",
+      "debtAmt": "80333396",
+      "principal": 20
+    },
+    "64": {
+      "collateralAmt": "100307362968309745922",
+      "debtAmt": "80333986",
+      "principal": 20
+    },
+    "65": {
+      "collateralAmt": "100392264744340706985",
+      "debtAmt": "80333368",
+      "principal": 20
+    },
+    "66": {
+      "collateralAmt": "100383549335983400192",
+      "debtAmt": "80333354",
+      "principal": 20
+    },
+    "67": {
+      "collateralAmt": "100374231881396753540",
+      "debtAmt": "80332738",
+      "principal": 20
+    },
+    "68": {
+      "collateralAmt": "100364917042513820338",
+      "debtAmt": "80332119",
+      "principal": 20
+    },
+    "69": {
+      "collateralAmt": "100356958138249728817",
+      "debtAmt": "80332860",
+      "principal": 20
+    },
+    "70": {
+      "collateralAmt": "100347641968423416052",
+      "debtAmt": "80332242",
+      "principal": 20
+    },
+    "71": {
+      "collateralAmt": "100367675371808292263",
+      "debtAmt": "80332832",
+      "principal": 20
+    },
+    "72": {
+      "collateralAmt": "100358363434804723806",
+      "debtAmt": "80332215",
+      "principal": 20
+    },
+    "73": {
+      "collateralAmt": "100350249855653001015",
+      "debtAmt": "80332804",
+      "principal": 20
+    },
+    "74": {
+      "collateralAmt": "100340693324173702881",
+      "debtAmt": "80332186",
+      "principal": 20
+    },
+    "75": {
+      "collateralAmt": "100330561993682076984",
+      "debtAmt": "80331569",
+      "principal": 20
+    },
+    "76": {
+      "collateralAmt": "100323560861490230922",
+      "debtAmt": "80334119",
+      "principal": 20
+    },
+    "77": {
+      "collateralAmt": "100314008860608309042",
+      "debtAmt": "80334106",
+      "principal": 20
+    },
+    "78": {
+      "collateralAmt": "100410932980266552698",
+      "debtAmt": "80333487",
+      "principal": 20
+    },
+    "79": {
+      "collateralAmt": "100402216144154124300",
+      "debtAmt": "80333474",
+      "principal": 20
+    },
+    "80": {
+      "collateralAmt": "100394098065224314856",
+      "debtAmt": "80334062",
+      "principal": 20
+    },
+    "81": {
+      "collateralAmt": "100384778140879885109",
+      "debtAmt": "80333445",
+      "principal": 20
+    },
+    "82": {
+      "collateralAmt": "100376063702955734053",
+      "debtAmt": "80333431",
+      "principal": 20
+    },
+    "83": {
+      "collateralAmt": "100366747422655948823",
+      "debtAmt": "80332814",
+      "principal": 20
+    },
+    "84": {
+      "collateralAmt": "100358635951886561182",
+      "debtAmt": "80333403",
+      "principal": 20
+    },
+    "85": {
+      "collateralAmt": "100349322044708804126",
+      "debtAmt": "80332786",
+      "principal": 20
+    },
+    "86": {
+      "collateralAmt": "100414272544360190793",
+      "debtAmt": "80334732",
+      "principal": 20
+    },
+    "87": {
+      "collateralAmt": "100404952014923505278",
+      "debtAmt": "80334115",
+      "principal": 20
+    },
+    "88": {
+      "collateralAmt": "100395631770266501708",
+      "debtAmt": "80333497",
+      "principal": 20
+    },
+    "89": {
+      "collateralAmt": "100386312817334392525",
+      "debtAmt": "80332880",
+      "principal": 20
+    },
+    "90": {
+      "collateralAmt": "100376996162636249252",
+      "debtAmt": "80332262",
+      "principal": 20
+    },
+    "91": {
+      "collateralAmt": "100368884765010084151",
+      "debtAmt": "80332852",
+      "principal": 20
+    },
+    "92": {
+      "collateralAmt": "100359569476924912894",
+      "debtAmt": "80332233",
+      "principal": 20
+    },
+    "93": {
+      "collateralAmt": "100352214101842547441",
+      "debtAmt": "80333577",
+      "principal": 20
+    },
+    "94": {
+      "collateralAmt": "100342755049818709348",
+      "debtAmt": "80332960",
+      "principal": 20
+    },
+    "95": {
+      "collateralAmt": "100333875964347323294",
+      "debtAmt": "80333548",
+      "principal": 20
+    },
+    "96": {
+      "collateralAmt": "100323719795493774602",
+      "debtAmt": "80332932",
+      "principal": 20
+    },
+    "97": {
+      "collateralAmt": "100315366465827258640",
+      "debtAmt": "80334124",
+      "principal": 20
+    },
+    "98": {
+      "collateralAmt": "100315344197282788287",
+      "debtAmt": "80334110",
+      "principal": 20
+    },
+    "99": {
+      "collateralAmt": "100328232180174319458",
+      "debtAmt": "80333491",
+      "principal": 20
+    },
+    "100": {
+      "collateralAmt": "100319430967910456259",
+      "debtAmt": "80334232",
+      "principal": 20
+    },
+    "101": {
+      "collateralAmt": "100309275912920836256",
+      "debtAmt": "80333614",
+      "principal": 20
+    },
+    "102": {
+      "collateralAmt": "100303936972342751002",
+      "debtAmt": "80333600",
+      "principal": 20
+    },
+    "103": {
+      "collateralAmt": "100303098716380004066",
+      "debtAmt": "80332983",
+      "principal": 20
+    },
+    "104": {
+      "collateralAmt": "100303463737168319270",
+      "debtAmt": "80333571",
+      "principal": 20
+    },
+    "105": {
+      "collateralAmt": "100394751852952364780",
+      "debtAmt": "80334160",
+      "principal": 20
+    },
+    "106": {
+      "collateralAmt": "100386033589951840652",
+      "debtAmt": "80334147",
+      "principal": 20
+    },
+    "107": {
+      "collateralAmt": "100377310952300477831",
+      "debtAmt": "80334132",
+      "principal": 20
+    },
+    "108": {
+      "collateralAmt": "100368747280945331772",
+      "debtAmt": "80334269",
+      "principal": 20
+    },
+    "109": {
+      "collateralAmt": "100360612705479929523",
+      "debtAmt": "80376782",
+      "principal": 20
+    },
+    "110": {
+      "collateralAmt": "100348791348192085365",
+      "debtAmt": "80373670",
+      "principal": 20
+    },
+    "111": {
+      "collateralAmt": "100336616326891633691",
+      "debtAmt": "80370445",
+      "principal": 20
+    },
+    "112": {
+      "collateralAmt": "100339791438504730424",
+      "debtAmt": "80373653",
+      "principal": 20
+    },
+    "113": {
+      "collateralAmt": "100432778362886661788",
+      "debtAmt": "80370427",
+      "principal": 20
+    },
+    "114": {
+      "collateralAmt": "100420828662733965551",
+      "debtAmt": "80367201",
+      "principal": 20
+    },
+    "115": {
+      "collateralAmt": "100415309827383019482",
+      "debtAmt": "80370408",
+      "principal": 20
+    },
+    "116": {
+      "collateralAmt": "100403363762011910599",
+      "debtAmt": "80367183",
+      "principal": 20
+    },
+    "117": {
+      "collateralAmt": "100391420836152365015",
+      "debtAmt": "80363957",
+      "principal": 20
+    },
+    "118": {
+      "collateralAmt": "100389255129466827508",
+      "debtAmt": "80370519",
+      "principal": 20
+    },
+    "119": {
+      "collateralAmt": "100377313449637090717",
+      "debtAmt": "80367293",
+      "principal": 20
+    },
+    "120": {
+      "collateralAmt": "100371793061194642538",
+      "debtAmt": "80370499",
+      "principal": 20
+    },
+    "121": {
+      "collateralAmt": "100359853370362107984",
+      "debtAmt": "80367272",
+      "principal": 20
+    },
+    "122": {
+      "collateralAmt": "100354475902929137957",
+      "debtAmt": "80370617",
+      "principal": 20
+    },
+    "123": {
+      "collateralAmt": "100342538897836644143",
+      "debtAmt": "80367391",
+      "principal": 20
+    },
+    "124": {
+      "collateralAmt": "100336815930451429637",
+      "debtAmt": "80370596",
+      "principal": 20
+    },
+    "125": {
+      "collateralAmt": "100324074600795743863",
+      "debtAmt": "80367368",
+      "principal": 20
+    },
+    "126": {
+      "collateralAmt": "100330676425811331583",
+      "debtAmt": "80377142",
+      "principal": 20
+    }
+  }
+}

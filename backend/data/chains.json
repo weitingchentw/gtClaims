@@ -1,0 +1,22 @@
+{
+    "1":{
+        "name":"Ethereum",
+        "rpc":"https://ethereum-rpc.publicnode.com",
+        "explorer":"https://etherscan.io"
+    },
+    "42161":{
+        "name":"Arbitrum",
+        "rpc":"https://arb-pokt.nodies.app",
+        "explorer":"https://arbiscan.io"
+    },
+    "421614":{
+        "name":"Arbitrum Sepolia",
+        "rpc":"https://arbitrum-sepolia-rpc.publicnode.com",
+        "explorer":"https://sepolia.arbiscan.io"
+    },
+    "11155111":{        
+        "name":"Ethereum Sepolia",
+        "rpc":"https://rpc.therpc.io/ethereum-sepolia",
+        "explorer":"https://sepolia.etherscan.io"
+    }
+}

@@ -1,0 +1,3 @@
+# Add these to your .env file
+MERKLE_ROOT_CHAIN_1=0xe6c311e6e552c458a5078502005c92e0b312bc9993f1300d7f075cecbac4e8c9
+GT_CONTRACT_ADDRESS=0x... # Your GT NFT contract address
